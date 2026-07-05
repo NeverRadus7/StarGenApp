@@ -87,3 +87,4 @@
 /Users/herman/Студентське/C#-code/StarGenApp/StarGenApp/runtimes/win-arm64/native/libSkiaSharp.dll
 /Users/herman/Студентське/C#-code/StarGenApp/StarGenApp/runtimes/win-x64/native/libSkiaSharp.dll
 /Users/herman/Студентське/C#-code/StarGenApp/StarGenApp/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/herman/Студентське/C#-code/StarGenApp/obj/Debug/net10.0/StarGenApp.sourcelink.json

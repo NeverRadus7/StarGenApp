@@ -89,6 +89,16 @@ namespace MyApp
             int n;
             if (args == null || args.Length == 0) StarGen(temp.Next());
             else {
+                if (args[0] == "--help")
+                {
+                    Console.WriteLine("StarGenApp [count of generation] [seed]");
+                    return;
+                }
+                if (args[0] == "--about")
+                {
+                    Console.WriteLine("StarGenApp - Version: 1.0\n© NeverRadus7 - GNU - 2026\nhttps://github.com/NeverRadus7/StarGenApp");
+                    return;
+                }
                 n = int.Parse(args[0]);
                 if (args.Length == 1)
                 {
