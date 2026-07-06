@@ -35,18 +35,17 @@ namespace MyApp
 
             StarIs.Temp = Rand.Next(1000, 30000);
 
-            if (StarIs.Temp >= 30000)       StarIs.Spec = 0;
-            else if (StarIs.Temp >= 10000)  StarIs.Spec = 1;
-            else if (StarIs.Temp >= 7500)   StarIs.Spec = 2;
-            else if (StarIs.Temp >= 6000)   StarIs.Spec = 3;
-            else if (StarIs.Temp >= 5200)   StarIs.Spec = 4;
-            else if (StarIs.Temp >= 3700)   StarIs.Spec = 5;
-            else                            StarIs.Spec = 6;
+            if (StarIs.Temp >= 30000)       {StarIs.Spec = 0; StarIs.Luminos = 30000f + (Rand.NextDouble() * (100000f - 30000f));}
+            else if (StarIs.Temp >= 10000)  {StarIs.Spec = 1; StarIs.Luminos = 25f + (Rand.NextDouble() * (30000f - 25f));}
+            else if (StarIs.Temp >= 7500)   {StarIs.Spec = 2; StarIs.Luminos = 5f + (Rand.NextDouble() * (25f - 5f));}
+            else if (StarIs.Temp >= 6000)   {StarIs.Spec = 3; StarIs.Luminos = 1.5f + (Rand.NextDouble() * (5f - 1.5f));}
+            else if (StarIs.Temp >= 5200)   {StarIs.Spec = 4; StarIs.Luminos = 0.6f + (Rand.NextDouble() * (1.5f - 0.6f));}
+            else if (StarIs.Temp >= 3700)   {StarIs.Spec = 5; StarIs.Luminos = 0.08f + (Rand.NextDouble() * (1.5f - 0.08f));}
+            else                            {StarIs.Spec = 6; StarIs.Luminos = 0.001f + (Rand.NextDouble() * (0.08f - 0.001f));}
             
             double normalizedTemp = StarIs.Temp / 5778.0;
             StarIs.StarName = "RS-" + seed + "-" + Rand.Next(10000,99999);
-            StarIs.Luminos = Rand.NextDouble() * 1000.0;
-            StarIs.Mass = Math.Pow(StarIs.Luminos, 1.0/3.5);
+            StarIs.Mass = Math.Pow(StarIs.Luminos, 1.0 / 3.5);
             StarIs.Radius = Math.Sqrt(StarIs.Luminos) / Math.Pow(normalizedTemp, 2.0);
             
             // Console.WriteLine($"Star: {StarIs.StarName} - Temp: {StarIs.Temp} K - SC: {Spec[StarIs.Spec]} - Luminos: {StarIs.Luminos} LS - Mass: {StarIs.Mass} - Radius: {StarIs.Radius}");
@@ -96,9 +95,10 @@ namespace MyApp
                 }
                 if (args[0] == "--about")
                 {
-                    Console.WriteLine("StarGenApp - Version: 1.0\n© NeverRadus7 - GNU - 2026\nhttps://github.com/NeverRadus7/StarGenApp");
+                    Console.WriteLine("StarGenApp - Version: 1.1\n© NeverRadus7 - GNU - 2026\nhttps://github.com/NeverRadus7/StarGenApp");
                     return;
                 }
+
                 n = int.Parse(args[0]);
                 if (args.Length == 1)
                 {

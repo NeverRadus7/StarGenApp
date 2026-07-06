@@ -1,0 +1,4 @@
+/media/herman/disk/GitHub/StarGenApp/stargen2/StarGenApp.pdb
+/media/herman/disk/GitHub/StarGenApp/stargen2/libHarfBuzzSharp.so
+/media/herman/disk/GitHub/StarGenApp/stargen2/libSkiaSharp.so
+/media/herman/disk/GitHub/StarGenApp/stargen2/StarGenApp

@@ -1,30 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "/Users/herman/Студентське/C#-code/StarGenApp/StarGenApp.csproj": {}
+    "/media/herman/disk/GitHub/StarGenApp/StarGenApp.csproj": {}
   },
   "projects": {
-    "/Users/herman/Студентське/C#-code/StarGenApp/StarGenApp.csproj": {
+    "/media/herman/disk/GitHub/StarGenApp/StarGenApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/herman/Студентське/C#-code/StarGenApp/StarGenApp.csproj",
+        "projectUniqueName": "/media/herman/disk/GitHub/StarGenApp/StarGenApp.csproj",
         "projectName": "StarGenApp",
-        "projectPath": "/Users/herman/Студентське/C#-code/StarGenApp/StarGenApp.csproj",
-        "packagesPath": "/Users/herman/.nuget/packages/",
-        "outputPath": "/Users/herman/Студентське/C#-code/StarGenApp/obj/",
+        "projectPath": "/media/herman/disk/GitHub/StarGenApp/StarGenApp.csproj",
+        "packagesPath": "/home/herman/.nuget/packages/",
+        "outputPath": "/media/herman/disk/GitHub/StarGenApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/herman/.nuget/NuGet/NuGet.Config"
+          "/home/herman/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -39,13 +39,18 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.9, )",
+              "autoReferenced": true
+            },
             "ScottPlot": {
               "target": "Package",
               "version": "[5.1.59, )"
@@ -62,12 +67,26 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+              "version": "[10.0.9, 10.0.9]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.linux-x64",
+              "version": "[10.0.9, 10.0.9]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.linux-x64",
+              "version": "[10.0.9, 10.0.9]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.301/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.109/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -342,6 +361,11 @@
             "System.Xml.XPath": "(,4.3.32767]",
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
+        }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
         }
       }
     }

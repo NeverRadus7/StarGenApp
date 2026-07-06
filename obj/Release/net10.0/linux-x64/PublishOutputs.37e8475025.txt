@@ -1,0 +1,4 @@
+/media/herman/disk/GitHub/StarGenApp/bin/Release/net10.0/linux-x64/publish/StarGenApp.pdb
+/media/herman/disk/GitHub/StarGenApp/bin/Release/net10.0/linux-x64/publish/libHarfBuzzSharp.so
+/media/herman/disk/GitHub/StarGenApp/bin/Release/net10.0/linux-x64/publish/libSkiaSharp.so
+/media/herman/disk/GitHub/StarGenApp/bin/Release/net10.0/linux-x64/publish/StarGenApp
