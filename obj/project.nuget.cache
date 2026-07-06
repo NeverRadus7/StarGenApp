@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "MW9cb45y8Kg=",
+  "dgSpecHash": "FHKQy9I3/sY=",
   "success": true,
   "projectFilePath": "/media/herman/disk/GitHub/StarGenApp/StarGenApp.csproj",
   "expectedPackageFiles": [
@@ -8,16 +8,12 @@
     "/home/herman/.nuget/packages/harfbuzzsharp.nativeassets.linux/8.3.1.1/harfbuzzsharp.nativeassets.linux.8.3.1.1.nupkg.sha512",
     "/home/herman/.nuget/packages/harfbuzzsharp.nativeassets.macos/8.3.1.1/harfbuzzsharp.nativeassets.macos.8.3.1.1.nupkg.sha512",
     "/home/herman/.nuget/packages/harfbuzzsharp.nativeassets.win32/8.3.1.1/harfbuzzsharp.nativeassets.win32.8.3.1.1.nupkg.sha512",
-    "/home/herman/.nuget/packages/microsoft.net.illink.tasks/10.0.9/microsoft.net.illink.tasks.10.0.9.nupkg.sha512",
     "/home/herman/.nuget/packages/scottplot/5.1.59/scottplot.5.1.59.nupkg.sha512",
     "/home/herman/.nuget/packages/skiasharp/3.119.0/skiasharp.3.119.0.nupkg.sha512",
     "/home/herman/.nuget/packages/skiasharp.harfbuzz/3.119.0/skiasharp.harfbuzz.3.119.0.nupkg.sha512",
     "/home/herman/.nuget/packages/skiasharp.nativeassets.linux.nodependencies/3.119.0/skiasharp.nativeassets.linux.nodependencies.3.119.0.nupkg.sha512",
     "/home/herman/.nuget/packages/skiasharp.nativeassets.macos/3.119.0/skiasharp.nativeassets.macos.3.119.0.nupkg.sha512",
-    "/home/herman/.nuget/packages/skiasharp.nativeassets.win32/3.119.0/skiasharp.nativeassets.win32.3.119.0.nupkg.sha512",
-    "/home/herman/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/10.0.9/microsoft.netcore.app.runtime.linux-x64.10.0.9.nupkg.sha512",
-    "/home/herman/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/10.0.9/microsoft.aspnetcore.app.runtime.linux-x64.10.0.9.nupkg.sha512",
-    "/home/herman/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.9/microsoft.netcore.app.host.linux-x64.10.0.9.nupkg.sha512"
+    "/home/herman/.nuget/packages/skiasharp.nativeassets.win32/3.119.0/skiasharp.nativeassets.win32.3.119.0.nupkg.sha512"
   ],
   "logs": []
 }

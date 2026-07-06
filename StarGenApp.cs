@@ -3,6 +3,10 @@ using System.Collections.Generic;
 
 namespace MyApp
 {
+    class Settings
+    {
+        public static float PlanetDistanceCoef = 0.15f;
+    }
     class Program
     {
         static double SB_const = 5.67 * Math.Pow(10,-8); // Stefan-Boltzmann const
@@ -47,9 +51,7 @@ namespace MyApp
             StarIs.StarName = "RS-" + seed + "-" + Rand.Next(10000,99999);
             StarIs.Mass = Math.Pow(StarIs.Luminos, 1.0 / 3.5);
             StarIs.Radius = Math.Sqrt(StarIs.Luminos) / Math.Pow(normalizedTemp, 2.0);
-            
-            // Console.WriteLine($"Star: {StarIs.StarName} - Temp: {StarIs.Temp} K - SC: {Spec[StarIs.Spec]} - Luminos: {StarIs.Luminos} LS - Mass: {StarIs.Mass} - Radius: {StarIs.Radius}");
-            
+                        
             Console.WriteLine("\n" + new string('=', 108));
             Console.WriteLine($"| System: {StarIs.StarName}");
             Console.WriteLine(new string('=',108));
@@ -68,15 +70,15 @@ namespace MyApp
             for (int i = 0; i < planetCount; i++)
             {
                 StarIs.Planets[i].PlanetName = StarIs.StarName + "-" + (i+1);
-                StarIs.Planets[i].ao = 0.01 + (Rand.NextDouble() * (128.0 - 0.01));
+                if (i > 0) StarIs.Planets[i].ao = (Settings.PlanetDistanceCoef + Rand.NextDouble()) * (i+1) + (Rand.NextSingle() + StarIs.Planets[i-1].ao);
+                else StarIs.Planets[i].ao = (Settings.PlanetDistanceCoef + Rand.NextDouble()) * (i+1);
                 StarIs.Planets[i].albedo = Rand.NextSingle();
-                StarIs.Planets[i].radius = Rand.Next(1000, 64000);
+                StarIs.Planets[i].radius = Rand.Next(1000, 153000); // Max. in radius this the HAT-P-67b.
                 
                 double calculatedTemp = Math.Pow(((StarIs.Luminos*energySun) * (1 - StarIs.Planets[i].albedo)) / (16 * 3.14 * SB_const * Math.Pow((StarIs.Planets[i].ao * au), 2)), 1.0/4.0);
                 StarIs.Planets[i].effective_temp = calculatedTemp;
                 
-                Console.WriteLine($"| {i + 1, 1} | {StarIs.Planets[i].PlanetName, -28} | {StarIs.Planets[i].ao, -12:F2} | {StarIs.Planets[i].albedo, -12:F2} | {StarIs.Planets[i].radius, -12:F2} | {StarIs.Planets[i].effective_temp, -24:F0} |");
-                // Console.WriteLine($"    - Planet: {StarIs.Planets[i].PlanetName} - A.U: {StarIs.Planets[i].ao} - Albedo: {StarIs.Planets[i].albedo} - Radius: {StarIs.Planets[i].radius} km - Eff. Temp: {StarIs.Planets[i].effective_temp} K");
+                Console.WriteLine($"| {i + 1, 1} | {StarIs.Planets[i].PlanetName, -28} | {StarIs.Planets[i].ao, -12:F2} | {StarIs.Planets[i].albedo, -12:F2} | {StarIs.Planets[i].radius, -12} | {StarIs.Planets[i].effective_temp, -24:F0} |");
             }
 
             Console.WriteLine("" + new string('-', 108));
@@ -93,9 +95,10 @@ namespace MyApp
                     Console.WriteLine("StarGenApp [count of generation] [seed]");
                     return;
                 }
+
                 if (args[0] == "--about")
                 {
-                    Console.WriteLine("StarGenApp - Version: 1.1\n© NeverRadus7 - GNU - 2026\nhttps://github.com/NeverRadus7/StarGenApp");
+                    Console.WriteLine("\nStarGenApp - Version: 1.1.1\n© NeverRadus7 - GNU - 2026\nhttps://github.com/NeverRadus7/StarGenApp");
                     return;
                 }
 
