@@ -1,0 +1,4 @@
+/Users/herman/Студентське/C#-code/StarRel/StarGenApp.pdb
+/Users/herman/Студентське/C#-code/StarRel/libHarfBuzzSharp.dylib
+/Users/herman/Студентське/C#-code/StarRel/libSkiaSharp.dylib
+/Users/herman/Студентське/C#-code/StarRel/StarGenApp

@@ -11,9 +11,9 @@ using System;
 using System.Reflection;
 
 [assembly: System.Reflection.AssemblyCompanyAttribute("StarGenApp")]
-[assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
+[assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a351672e43e1c16a5637bf7822a397ea259782e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+250173e2ead4b362fd4a7848f971e7ea189684cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("StarGenApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StarGenApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

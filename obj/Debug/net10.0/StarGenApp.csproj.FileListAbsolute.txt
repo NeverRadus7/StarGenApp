@@ -154,3 +154,8 @@
 /Users/herman/Студентське/C#-code/StarGenApp/StarGen/runtimes/win-arm64/native/libSkiaSharp.dll
 /Users/herman/Студентське/C#-code/StarGenApp/StarGen/runtimes/win-x64/native/libSkiaSharp.dll
 /Users/herman/Студентське/C#-code/StarGenApp/StarGen/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/herman/Студентське/C#-code/StarApp/StarGenApp
+/Users/herman/Студентське/C#-code/StarApp/StarGenApp.deps.json
+/Users/herman/Студентське/C#-code/StarApp/StarGenApp.runtimeconfig.json
+/Users/herman/Студентське/C#-code/StarApp/StarGenApp.dll
+/Users/herman/Студентське/C#-code/StarApp/StarGenApp.pdb
